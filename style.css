@@ -1,0 +1,162 @@
+/* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Hero Section */
+.hero {
+  background: url("assets/hero-coffee.jpg") center/cover no-repeat;
+  min-height: calc(100vh - 80px); /* take full screen minus navbar height */
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding-top: 40px; /* extra safety space */
+}
+
+.hero h1 {
+  text-shadow: 2px 2px 5px rgba(0,0,0,0.7);
+}
+.hero p {
+  font-size: 1.2rem;
+}
+
+/* Buttons */
+#about-btn, #blogbtn {
+  background-color: #6f4e37;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 20px;
+  transition: all 0.3s ease;
+}
+#about-btn:hover, #blogbtn:hover {
+  background-color: #4b2e1f;
+  transform: scale(1.05);
+}
+
+/* Menu cards */
+.menu-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.menu-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+.menu-card .price {
+  font-weight: bold;
+  color: #6f4e37;
+}
+
+/* Blog cards */
+.blog-card img {
+  height: 200px;
+  object-fit: cover;
+}
+.blog-card button {
+  margin-top: 10px;
+}
+
+/* Contact section */
+#contact input, #contact textarea {
+  border-radius: 10px;
+}
+
+/* Footer */
+footer {
+  font-size: 0.9rem;
+}
+
+/* Navbar Fix */
+body {
+  padding-top: 80px !important;  /* Push all page content below navbar */
+}
+
+.navbar {
+  background-color: #111 !important;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+}
+
+.navbar-brand {
+  color: #fff !important;
+  font-weight: bold;
+}
+.menu-item img {
+  width: 250px;   /* set fixed width */
+  height: 200px;  /* set fixed height */
+  object-fit: cover; /* crops image nicely */
+  border-radius: 10px; /* optional, for rounded corners */
+}
+.menu .card img {
+  width: 100%;
+  height: 250px;   /* Fix height for all images */
+  object-fit: cover;  /* Crop image without stretching */
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+}
+.read-btn {
+  background-color: #6f4e37; /* coffee brown */
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.read-btn:hover {
+  background-color: #4b2e2e; /* darker brown */
+}
+#readMoreBtn {
+  background-color: #6f4e37; /* Coffee Brown */
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#readMoreBtn:hover {
+  background-color: #4b2e20; /* Darker Brown */
+}
+/* Testimonials */
+#testimonials .card {
+  border-radius: 15px;
+  transition: transform 0.3s ease;
+}
+#testimonials .card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+/* Special Offers */
+#offers {
+  background-attachment: fixed;
+  border-radius: 10px;
+}
+#offers h2, #offers p {
+  text-shadow: 2px 2px 5px rgba(0,0,0,0.6);
+}
+/* Gallery */
+#gallery img {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+#gallery img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+/* Highlight active nav link */
+.navbar .nav-link.active {
+  color: #d2691e !important;  /* coffee brown */
+  font-weight: bold;
+  border-bottom: 2px solid #d2691e; /* underline effect */
+}
